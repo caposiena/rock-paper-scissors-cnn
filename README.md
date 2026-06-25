@@ -104,7 +104,7 @@ py src\predict.py
 Durante le prove il modello ha raggiunto un'accuratezza sul test set di circa **96%**, mostrando buone prestazioni nel riconoscimento delle tre classi.
 
 Le prestazioni migliori sono state ottenute con immagini simili a quelle del dataset. Utilizzando fotografie reali possono verificarsi alcuni errori, soprattutto se lo sfondo è molto diverso da quello usato durante l'addestramento.
-
+È stato effettuato anche un test con una fotografia reale della mano. Il modello ha riconosciuto correttamente il gesto "scissors" con una confidenza dell'86.96%, confermando una buona capacità di generalizzazione anche al di fuori del dataset di addestramento.
 ---
 
 ## Considerazioni finali
